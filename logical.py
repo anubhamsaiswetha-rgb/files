@@ -1,0 +1,5 @@
+a = int(input("enter first number: "))
+b = int(input("enter second number: "))
+print(a>10 and b<5)
+print(a>15 or b<10)
+print(not(a>b))
